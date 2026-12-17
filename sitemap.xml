@@ -30,7 +30,7 @@
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://lowspeccheck.vercel.app/?tab=gpu&gpu1=rx-6600&gpu2=rtx-3060-12gb</loc>
+<loc>https://lowspeccheck.vercel.app/?tab=gpu&ampgpu1=rx-6600&gpu2=rtx-3060-12gb</loc>
 <lastmod>2026-12-17</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
